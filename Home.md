@@ -30,7 +30,7 @@ You can check out a copy of our source code, or you can view the entire reposito
 
     svn checkout http://svn.github.com/briancline/ircplanet
 
-To update a copy of the source you have already checked out, simply go to the root \`ircplanet\` directory and issue the following command:
+To update a copy of the source you have already checked out, simply go to the root `ircplanet` directory and issue the following command:
 
     svn update
 
@@ -39,8 +39,6 @@ To update a copy of the source you have already checked out, simply go to the ro
 You may find a running list of all changes at <http://code.google.com/p/ircplanet/source/list>.
 
 ------------------------------------------------------------------------
-
-<wiki:gadget url="http://www.ohloh.net/projects/5111/widgets/project_basic_stats.xml" height="220"  border="1" /> <wiki:gadget url="http://www.ohloh.net/projects/5111/widgets/project_thin_badge.xml" height="36"  border="0" /> <wiki:gadget url="http://www.ohloh.net/projects/5111/widgets/project_users.xml" height="100"  border="0" />
 
   [Report a bug]: http://code.google.com/p/ircplanet/issues/entry?template=Defect%20report%20from%20user
   [Request a feature]: http://code.google.com/p/ircplanet/issues/entry?template=Feature%20request
